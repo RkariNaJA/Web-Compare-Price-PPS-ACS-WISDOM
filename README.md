@@ -115,21 +115,22 @@ unit-testable — and it is the part that matters most.
 
 ## Screenshots
 
-**Compare** — all three sources loaded, the matching rules stated up front, and a verdict on every
-row. Diff rows name the source that disagrees and by how much.
+**Compare** — how many rows each source found and agreed on, the filters, and a verdict on every
+row. The size and FOB columns show which price was used, and Diff rows name the source that
+disagrees and by how much.
 
-![The compare view: ACS, Costsheet and PPS preview panels above the validation rules, and a results
-table with a verdict on each row](docs/images/compare.jpg)
+![The compare view: match counts for PPS, ACS and Costsheet above the filters, and a results table
+with size, FOB source, FOB values and a verdict on each row](docs/images/compare.jpg)
 
 **Summary** — the same validation as a quality picture: one donut per factory, never lumped
-together, plus a factory × season breakdown.
+together. Click a donut to open that factory's per-season numbers, above the factory totals.
 
-![The summary view: a Match/Diff/No Key donut for each of four factories, above a factory by season
-breakdown table](docs/images/summary.jpg)
+![The summary view: a Match/Diff/No Key donut for each of four factories, one factory's per-season
+breakdown opened below them, and the factory totals table](docs/images/summary.jpg)
 
-| Sign-in | Home |
-| --- | --- |
-| ![The login page](docs/images/login.jpg) | ![The view picker after signing in](docs/images/home.jpg) |
+| Set up a validation | Sign-in | Home |
+| --- | --- | --- |
+| ![The setup screen: ACS, Costsheet and PPS cards feeding into a Validate button](docs/images/setup.jpg) | ![The login page](docs/images/login.jpg) | ![The view picker after signing in](docs/images/home.jpg) |
 
 <sub>Business identifiers — developer names, style numbers, cost sheet numbers, MSC and colourway codes,
 factory codes and seasons — are redacted in these screenshots.</sub>
